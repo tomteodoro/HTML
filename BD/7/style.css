@@ -1,0 +1,163 @@
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+  background-color: #d6f5fa;
+}
+  
+ .algo img {
+    border-radius: 3px;
+    height: 80px;
+    width: 250px;
+    border-radius: 3px;
+    gap: 20px;
+
+
+ }
+    .algo h1 {
+    margin-left: 20px;
+    align-self: center;
+    text-align: center;
+    font-size: 25px;
+    color: black;
+    margin-top: 5px;
+    overflow: auto;
+    font-family: "Noto Serif", serif;
+   font-optical-sizing: auto;
+}
+.imagen {
+margin-left: 120px;
+}
+header {
+  background-image: linear-gradient(#A3C9E2, #A8E6E6);
+  padding: 30px 50px 10px; /* ajustar padding para controlar espaço */
+  border-radius: 5px;
+
+  display: flex;
+  flex-direction: column; /* organiza os filhos em coluna */
+  justify-content: space-between; /* espaço entre topo e base */
+  height: 170px; /* altura fixa para o header */
+}
+.container {
+    margin-top: 200px;
+  display: flex;
+  align-items: center;      /* centraliza verticalmente */
+  justify-content: center;  /* centraliza horizontalmente */
+  gap: 20px;
+  height: 150px;            /* altura suficiente para a imagem e texto */
+  text-align: center;
+}
+
+.container img {
+  border-radius: 3px;
+  margin: 0; /* removendo margens fixas */
+}
+
+.container h1 {
+  font-size: 25px;
+  color: black;
+  margin: 0;
+  font-optical-sizing: auto;
+}
+.h11{
+    text-align: center;
+    margin-top: 50px;
+}
+
+.sgbdContainer{
+   border: solid black 2px;
+   border-radius: 20px;
+   margin-left: 350px;
+   margin-right: 350px;
+   padding: 20px 50px 10px;
+   font-size: 23px;
+   background-image: linear-gradient(#A3C9E2, #A8E6E6 );
+}
+
+.menu {
+  background-color: #11111100;
+  padding: 15px 20px;
+  display: flex;
+  gap: 20px;
+}
+
+/* Menu centralizado */
+.menu {
+  padding: 15px 20px;
+  display: flex;
+  justify-content: center;  /* <-- Centraliza os itens no eixo horizontal */
+  gap: 30px; /* Espaço entre os links */
+}
+
+/* Estilo dos links */
+.menu a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  position: relative;
+  transition: color 1.5s ease;
+  font-size: 20px;
+}
+
+/* Efeito de brilho */
+.menu a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #2174bd, transparent);
+  background-size: 300% 100%;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.menu a:hover {
+  color: #3c69a1;
+}
+
+.menu a:hover::after {
+  opacity: 1;
+  animation: shimmer111 20s linear infinite !important;
+}
+
+/* Animação da linha */
+@keyframes shimmer111 {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+footer{
+   background-image: linear-gradient(#A3C9E2, #A8E6E6);
+   padding: 50px;
+   text-align: center;
+}
+.img-container {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* espaço entre as imagens */
+}
+
+.img-container img {
+  border-radius: 50%;
+  transition: transform 0.3s ease; /* suaviza o movimento */
+}
+
+.img-container img:hover {
+  transform: scale(1.1); /* dá o zoom quando o mouse passa */
+}
+.container8 {
+    display: flex;
+    justify-content: center;
+}
+.img4{
+    justify-content: center;
+
+}

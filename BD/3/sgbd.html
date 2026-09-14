@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa aplicada</title>
+        <link rel="stylesheet" href="style.css">
+</head>
+<body>
+                <header>
+        <h1>Banco de dados - SGBD</h1>
+    <ul>
+        <li><a href="#home" class="menu"> O que é</a></li>
+        <li><a href="#sobre" class="menu">Funções principais</a></li>
+        <li><a href="#contato" class="menu">Exemplos</a></li>
+        <li><a href="#contato" class="menu">Tipos</a></li>
+        <li><a href="#contato" class="menu">Características</a></li>
+    </ul>
+      </header> 
+          <main>
+        <section id="o que é" class="conteudo">
+            <h2>O que é e para que serve um SGBD </h2>
+            <p>Um SGBD (Sistema Gerenciador de Banco de Dados) é um software que atua como uma interface entre os usuários/aplicativos e o banco de dados, sendo responsável por gerenciar, organizar e controlar o acesso aos dados. Sua principal função é permitir a criação, manipulação, consulta e recuperação de dados de forma segura e eficiente, além de garantir a integridade, disponibilidade e segurança das informações por meio de recursos como controle de acesso, backups e monitoramento.  
+
+Para que serve um SGBD: 
+Gerenciamento de dados: Permite criar, alterar, excluir e consultar dados dentro do banco de dados.  
+Interface de acesso: Fornece uma interface (geralmente via linguagens como SQL) para que aplicações e usuários possam interagir com os dados sem precisar gerenciar a estrutura de armazenamento diretamente.  
+Segurança: Controla o acesso aos dados, definindo permissões para diferentes usuários para garantir a segurança e a integridade das informações.  
+Integridade e consistência: Garante que os dados sejam armazenados de forma correta e consistente, relacionando tabelas e mantendo a qualidade das informações.  
+Backup e recuperação: Oferece funcionalidades para fazer cópias de segurança (backup) dos dados, permitindo a restauração em caso de falhas, exclusões acidentais ou ataques.  
+Otimização e desempenho: Otimiza a forma como os dados são armazenados e recuperados, garantindo o bom desempenho do sistema.  
+Criação de aplicações: É a base para a criação de aplicações de grande escala, como sistemas de gestão empresarial (ERP), sistemas de gestão de clientes (CRM) e plataformas de e-commerce. </p>
+        </section>
+
+        <section id="funçoes" class="conteudo">
+            <h2>Funções principais de um SGBD </h2>
+            <p>As funções principais de um SGBD (Sistema Gerenciador de Banco de Dados) incluem o gerenciamento de dados, segurança, integridade e concorrência. Ele é responsável por armazenar, manipular e organizar dados de forma estruturada e segura, controlar o acesso por múltiplos usuários, garantir a consistência dos dados mesmo em caso de falhas, e otimizar o desempenho das consultas.  
+
+Funções principais 
+Gerenciamento de dados: 
+Criação da estrutura do banco de dados e seus modelos (relacional, NoSQL, etc.).  
+Manipulação de dados através de linguagens de consulta como SQL, permitindo inserir, atualizar e excluir registros.  
+Armazenamento eficiente e organização física dos dados em arquivos.  
+Segurança e autorização: 
+Controle de acesso para definir quem pode ver e manipular quais dados.  
+Autenticação e autorização de usuários.  
+Proteção contra acesso não autorizado.  
+Integridade e consistência: 
+Garantia de que os dados sejam válidos e consistentes, evitando conflitos.  
+Manutenção das propriedades ACID (Atomicidade, Consistência, Isolamento e Durabilidade) nas transações.  
+Recuperação de dados após falhas, através de backups e logs de transação.  
+Concorrência: 
+Permite que múltiplos usuários acessem e modifiquem os dados simultaneamente sem causar inconsistências ou corrupção de dados.  
+Otimização de desempenho: 
+Otimiza as consultas e o acesso aos dados através de recursos como índices e cache.  
+Administração e monitoramento: 
+Fornece ferramentas para gerenciar o banco de dados, como monitoramento de desempenho e realização de backups. </p>
+        </section>
+
+        <section id="exemplos" class="conteudo">
+            <h2>Exemplos práticos </h2>
+            <p>Exemplos práticos de SGBDs incluem MySQL e PostgreSQL (para aplicações web e sistemas relacionais), SQL Server e Oracle (para grandes sistemas corporativos) e MongoDB (para aplicações que exigem flexibilidade com dados semi-estruturados). Outros exemplos incluem SQLite e Microsoft Access.  
+Exemplos práticos de SGBDs 
+MySQL: Um dos SGBDs relacionais de código aberto mais populares, amplamente utilizado em aplicações web (como sites e e-commerces) que precisam de estabilidade e compatibilidade com linguagens como PHP e Python.  
+PostgreSQL: Um SGBD objeto-relacional de código aberto, conhecido por sua robustez e extensibilidade. É uma ótima escolha para aplicações que necessitam de funcionalidades avançadas e integridade de dados complexa.  
+Oracle: Um SGBD comercial líder no mercado corporativo, usado por grandes empresas para gerenciar dados de forma segura e escalável. Utiliza a linguagem procedural PL/SQL para manipulação.  
+SQL Server: Desenvolvido pela Microsoft, é um SGBD relacional popular para empresas que utilizam o ecossistema da Microsoft. É conhecido pela integração com outras ferramentas e pela linguagem T-SQL.  
+MongoDB: Um SGBD orientado a documentos, ideal para projetos que lidam com dados semi-estruturados, como redes sociais e aplicativos móveis, devido à sua flexibilidade e escalabilidade.  
+SQLite: Um SGBD leve que não é baseado no modelo cliente-servidor. Ele é integrado diretamente em aplicativos, sendo muito usado em dispositivos móveis e aplicações desktop.  
+Microsoft Access: Incluído no pacote Microsoft Office, é um SGBD mais simples, adequado para pequenas empresas ou projetos pessoais que precisam de um banco de dados básico.  
+IBM DB2: Um sistema de gerenciamento de banco de dados relacional (SGDBR) da IBM, usado em ambientes corporativos. </p>
+        </section>
+
+        <section id="tipos" class="conteudo">
+            <h2>Tipos (Relacional e não relacional)</h2>
+            <p>Os Sistemas de Gerenciamento de Banco de Dados (SGBD) podem ser relacionais (SQL), que organizam dados em tabelas com linhas e colunas padronizadas, usando SQL para consultas, garantindo alta consistência e integridade, com escalabilidade principalmente vertical, ideais para dados estruturados como em bancos e e-commerces; e não relacionais (NoSQL), que usam modelos flexíveis como documentos, grafos ou chave-valor, com linguagens e APIs variadas, consistência eventual e escalabilidade horizontal, indicados para dados não estruturados ou de grande volume, como redes sociais, IoT e Big Data. Exemplos relacionais incluem MySQL, Oracle Database, SQL Server e SQLite, enquanto exemplos não relacionais são MongoDB, Cassandra, Neo4j e Redis. </p>
+        </section>
+
+        <section id="caracteristicas" class="conteudo">
+            <h2>Caracteristicas e importâncias</h2>
+            <p>Os SGBDs garantem controle de acesso, integridade, consistência e segurança dos dados, permitindo que apenas usuários autorizados manipulem informações e mantendo os dados corretos mesmo com acessos simultâneos. Eles oferecem backup e recuperação em caso de falhas, gerenciam transações complexas com propriedades ACID e controlam concorrência. No desenvolvimento de sistemas, são fundamentais para centralizar e organizar dados, proteger informações sensíveis, facilitar análises, agilizar a criação de sistemas como ERP e CRM e garantir disponibilidade contínua das informações. </p>
+        </section>
+    </main>
+
+
+        <footer>
+        <p>Pesquisa aplicada - Banco de dados - SGBD
+         Realizada por Beatriz M. e Lívia   
+        </p>
+    </footer>
+</body>
+</html>
