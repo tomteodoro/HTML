@@ -16,7 +16,7 @@ h2 {
 }
 
 /* Ativação do grid para todos os containers e itens */
-/* 1. Container Grid e Itens Grid */
+/* Container Grid e Itens Grid */
 .grid-container {
   display: grid;
   background-color: #eee;

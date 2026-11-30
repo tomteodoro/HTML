@@ -1,18 +1,22 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Aula 4 - Listas, Tabelas e Formulários">
     <title>Aula 4 - Listas, Tabelas e Formulários</title>
     <style>
-        table, th, td{
+        table, th, td {
             border: 1px solid black;
             border-collapse: collapse;
-            background-color: lightgray;
+        }
+        th {
+            background-color: lightblue;
         }
     </style>
 </head>
+
 <body>
     <header>
         <h1>Listas, Tabelas e Formulários</h1>
@@ -34,30 +38,42 @@
         <hr>
         <section>
             <h2>Tabela</h2>
-            <table border="1" height="100" width="300" cellpadding="15" cellspacing="15">
-            <tr>
-                <th colspan="2">Nome e Idade</th>
-                <!-- <th>Idade</th> -->
-            </tr>
-            <tr valign="top">
-                <td rowspan="2">Ana</td>
-                <td>20</td>
-            </tr>
-            <tr>
-                <!-- <td>Antonio</td> -->
-                <td>22</td>
-            </tr>
-            <tr valign="middle">
-                <td>Beatriz</td>
-                <td>19</td>
-            </tr>
-            <tr valign="bottom">
-                <td>José</td>
-                <td valign="bottom">19</td>
-            </tr>
+            <table width="300" height="300" cellpadding="30" cellspacing="30">
+                <tr>
+                    <th colspan="2">Nome e Idade</th>
+                    <!-- <th>Idade</th> -->
+                </tr>
+                <tr>
+                    <td rowspan="2" align="center" valign="middle">Raíssa</td>
+                    <td>20</td>
+                </tr>
+                <tr>
+                    <!-- <td>Antonio</td> -->
+                    <td>22</td>
+                </tr>
+                <tr>
+                    <td>Beatriz</td>
+                    <td>19</td>
+                </tr>
+                <tr>
+                    <td>José</td>
+                    <td>19</td>
+                </tr>
+                <tr>
+                    <td>
+                        <table>
+                            <tr>
+                                <td>Olá</td>
+                            </tr>
+                            <tr>
+                                <td>Tabelas</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
             </table>
         </section>
-        <hr>
     </main>
 </body>
+
 </html>
